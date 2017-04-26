@@ -42,10 +42,12 @@ La curva de aprendizaje para Angular es muy pequeña, lo que explica que mucha g
 Los dos puntos fuertes de Angular son el data binding y la inyección de dependencias:
 
 DATA BINDING
+
 Si vienes del país de jQuery, estarás familiarizado con el uso de selectores CSS para acceder al DOM. Cada vez que quieras obtener el valor de un input, necesitas usar $(‘input’).val();. No digo que este mal, pero cuando tienes aplicaciones grandes con muchos input boxes, llega a ser un tanto tedioso controlarlo.
 Con Angular se ha eliminado la manipulación del DOM y al ser modelo MVC (model-view-controller) tus datos están en un lugar. Mediante el data binding, la vista (archivos HTML) se actualizará automáticamente cada vez que el modelo cambie y viceversa.
 
 INYECCIÓN DE DEPENDENCIAS
+
 Una dependencia en tu código se produce cuando un objeto depende de otro. Hay diferentes grados de dependencia, pero tenerla en exceso hace que testear tu código sea complicado o que algunos procesos se ejecuten más tiempo de la cuenta.
 La inyección de dependencias es un método por el cual damos a un objeto las dependencias que requiere para su funcionamiento.
 
