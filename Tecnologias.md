@@ -1,6 +1,5 @@
-Welcome to the 2016-tfg-Mario-Fernandez wiki!
-
-En este esquema podemos ver como se comporta el stack MEAN, el cual hemos utilizado para desarrollar nuestra app. En este capitulo vamos a explicar como se comporta este paquete de 4 tecnologias: 
+Stack MEAN
+En este capitulo vamos a explicar como se comporta este paquete de 4 tecnologias: 
 MONGODB
 Mongo es una base de datos no relacional (NoSQL) de código abierto que guarda los datos en documentos tipo JSON (JavaScript Object Notation) pero en forma binaria (BSON) para hacer la integración de una manera más rápida. Se pueden ejecutar operaciones en JavaScript en su consola en lugar de consultas SQL. Además tiene una gran integración con Node.js con los driver propio y con Mongoose. Debido a su flexibilidad es muy escalable y ayuda al desarrollo ágil de proyectos web.
 
