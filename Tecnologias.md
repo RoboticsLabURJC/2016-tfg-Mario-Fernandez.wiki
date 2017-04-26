@@ -11,9 +11,13 @@ Express es una plataforma ligera para construir aplicaciones web usando NodeJS. 
 
 Express esconde muchas funcionalidades internas de Node, lo que te permite sumergirte en el código de tu aplicación y conseguir tus objetivos de forma muy rápida. Es fácil de aprender y te deja cierta flexibilidad con su estructura.
 Por algo es el framework más popular de Node. Algunos nombres destacados que usan Express son:
+
 ♣	MySpace
+
 ♣	LinkedIn
+
 ♣	Klout
+
 ♣	Segment.io
 
 De entre tantas cosas que puede hacer este framework, podemos destacar:
